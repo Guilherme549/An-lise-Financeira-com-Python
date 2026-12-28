@@ -1,0 +1,26 @@
+id,data,cliente_id,tipo,valor,descricao,categoria
+1,2026-01-05,CLI001,credito,4200.00,Salário janeiro,salario
+2,2026-01-08,CLI002,debito,245.90,Supermercado Central,compra
+3,2026-01-12,CLI003,credito,12500.00,Transferência empresarial,transferencia
+19,2026-01-15,CLI001,debito,abc,Erro de sistema,compra
+4,2026-01-18,CLI001,debito,1200.00,Aluguel apartamento,moradia
+1,2026-01-05,CLI001,credito,4200.00,Salário janeiro duplicado,salario
+5,2026-01-25,CLI004,debito,89.90,Plano de streaming,assinatura
+6,2026-02-02,CLI002,credito,5800.00,Salário fevereiro,salario
+20,2026-02-05,,debito,200.00,Sem cliente informado,transferencia
+7,2026-02-10,CLI001,debito,315.40,Conta de energia elétrica,conta
+8,2026-02-14,CLI003,credito,15800.00,Resgate de investimento,transferencia
+21,15/02/2026,CLI002,credito,500.00,Data em formato BR,salario
+9,2026-02-22,CLI004,debito,640.00,Compra de equipamentos,compra
+10,2026-03-01,CLI001,credito,4200.00,Salário março,salario
+11,2026-03-06,CLI005,debito,185.50,Farmácia saúde,compra
+22,2026-03-08,CLI003,estorno,350.00,Tipo não suportado,transferencia
+12,2026-03-14,CLI002,debito,950.00,Passagem aérea,viagem
+23,2026-03-19,CLI004,debito,-150.00,Valor negativo inválido,compra
+13,2026-03-20,CLI005,credito,11200.00,Venda de veículo,transferencia
+14,2026-03-28,CLI003,debito,410.25,Restaurante corporativo,alimentacao
+15,2026-04-03,CLI004,credito,6100.00,Salário abril,salario
+,2026-04-05,CLI001,credito,800.00,ID ausente,transferencia
+16,2026-04-09,CLI001,debito,199.90,Internet fibra,conta
+17,2026-04-17,CLI002,debito,1350.00,Seguro automotivo,servico
+18,2026-04-26,CLI005,credito,2750.00,Freelance consultoria,salario

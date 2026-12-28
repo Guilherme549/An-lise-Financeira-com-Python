@@ -1,0 +1,68 @@
+{
+  "gerado_em": "2026-12-28",
+  "total_transacoes_validas": 18,
+  "total_transacoes_invalidas": 7,
+  "periodo": {
+    "data_mais_antiga": "2026-01-05",
+    "data_mais_recente": "2026-04-26",
+    "dias_decorridos": 111
+  },
+  "resumo_mensal": {
+    "2026-01": {
+      "quantidade": 5,
+      "total_credito": 16700.0,
+      "total_debito": 1535.8,
+      "saldo": 15164.2,
+      "media": 3647.16,
+      "maior_valor": 12500.0,
+      "menor_valor": 89.9
+    },
+    "2026-02": {
+      "quantidade": 4,
+      "total_credito": 21600.0,
+      "total_debito": 955.4,
+      "saldo": 20644.6,
+      "media": 5638.85,
+      "maior_valor": 15800.0,
+      "menor_valor": 315.4
+    },
+    "2026-03": {
+      "quantidade": 5,
+      "total_credito": 15400.0,
+      "total_debito": 1545.75,
+      "saldo": 13854.25,
+      "media": 3389.15,
+      "maior_valor": 11200.0,
+      "menor_valor": 185.5
+    },
+    "2026-04": {
+      "quantidade": 4,
+      "total_credito": 8850.0,
+      "total_debito": 1549.9,
+      "saldo": 7300.1,
+      "media": 2599.97,
+      "maior_valor": 6100.0,
+      "menor_valor": 199.9
+    }
+  },
+  "transacoes_suspeitas": [
+    {
+      "id": 3,
+      "cliente_id": "CLI003",
+      "data": "2026-01-12",
+      "valor": 12500.0
+    },
+    {
+      "id": 8,
+      "cliente_id": "CLI003",
+      "data": "2026-02-14",
+      "valor": 15800.0
+    },
+    {
+      "id": 13,
+      "cliente_id": "CLI005",
+      "data": "2026-03-20",
+      "valor": 11200.0
+    }
+  ]
+}
